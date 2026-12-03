@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+title: "Classic AI: How Artificial Intelligence Began, Before Deep Learning"
+message: "If you use these materials, please cite them using the metadata below."
+type: software
+authors:
+  - family-names: Hentabli
+    given-names: Hamza
+    orcid: "https://orcid.org/0000-0002-9530-2815"
+repository-code: "https://github.com/hentablihamza/classic-ai-course"
+url: "https://github.com/hentablihamza/classic-ai-course"
+abstract: >
+  A short, animated, beginner-friendly course in classic (pre-deep-learning)
+  artificial intelligence in 11 notebooks: a history of AI, problems as
+  search, uninformed and informed search, minimax and alpha-beta pruning,
+  local search and genetic algorithms, constraint satisfaction, logic and
+  expert systems, Bayes' rule and naive Bayes, and early machine learning
+  (perceptron, decision tree, k-NN). Taught at the University of Medea.
+keywords:
+  - artificial intelligence
+  - search
+  - A*
+  - minimax
+  - alpha-beta pruning
+  - constraint satisfaction
+  - expert systems
+  - naive bayes
+  - perceptron
+  - tutorial
+date-released: "2026-12-03"
